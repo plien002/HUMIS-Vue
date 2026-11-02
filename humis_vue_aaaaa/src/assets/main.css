@@ -1,0 +1,11 @@
+:root{
+  --histdeptgreen: #505a2f;
+  --black: #000;
+  --green-light: #b4b697;
+  --gray-light: #f2f1f0;
+}
+
+body {
+  background-color: #292827;
+  font-family: Arial, Helvetica, sans-serif;
+}
