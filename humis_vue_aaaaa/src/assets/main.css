@@ -1,11 +1,16 @@
-:root{
-  --histdeptgreen: #505a2f;
+@import "typography.css";
+
+:root {
+  --engDeptGreen: #505A2F;
   --black: #000;
-  --green-light: #b4b697;
-  --gray-light: #f2f1f0;
+  --green-light: #B4B697;
+  --grey-light: #F2F1F0;
+  --burgundy: #A12D37;
 }
 
 body {
-  background-color: #292827;
+  background-color: #282726;
   font-family: Arial, Helvetica, sans-serif;
+  display: flex;
+  justify-content: center;
 }
