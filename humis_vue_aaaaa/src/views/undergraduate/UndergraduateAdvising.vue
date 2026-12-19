@@ -3,6 +3,7 @@
 import InnerLayout from "@/views/layouts/inner-layout.vue";
 import TwoColumnLayout from "@/views/layouts/TwoColumnLayout.vue";
 import UndergradNav from "@/views/undergraduate/UndergradNav.vue";
+import UndergradAdvisingBlurb from "@/views/undergraduate/UndergradAdvisingBlurb.vue";
 
 </script>
 
@@ -16,7 +17,7 @@ import UndergradNav from "@/views/undergraduate/UndergradNav.vue";
       </template>
 
       <template #right-side>
-        <router-view/>
+        <undergrad-advising-blurb/>
       </template>
     </two-column-layout>
 
@@ -25,5 +26,6 @@ import UndergradNav from "@/views/undergraduate/UndergradNav.vue";
 </template>
 
 <style scoped>
+
 
 </style>

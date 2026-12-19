@@ -4,6 +4,7 @@ import InnerLayout from "@/views/layouts/inner-layout.vue";
 import TwoColumnLayout from "@/views/layouts/TwoColumnLayout.vue";
 import UndergradNav from "@/views/undergraduate/UndergradNav.vue";
 import UndergradBlurb from "@/views/undergraduate/UndergradBlurb.vue";
+
 </script>
 
 <template>
@@ -19,10 +20,17 @@ import UndergradBlurb from "@/views/undergraduate/UndergradBlurb.vue";
         <undergrad-blurb/>
       </template>
     </two-column-layout>
+
   </inner-layout>
 
 </template>
 
 <style scoped>
+
+h1 {
+  border-bottom: 15px solid var(--burgundy);
+  font-size: 32px;
+  padding: 0 5px 0 5px;
+}
 
 </style>
